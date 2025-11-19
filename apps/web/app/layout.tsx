@@ -2,6 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google"
 
 import "@workspace/ui/globals.css"
 import { Providers } from "@/components/providers"
+import { MainNav } from "@/components/layout/MainNav"
 
 const fontSans = Geist({
   subsets: ["latin"],
@@ -20,6 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <MainNav />
       <body
         className={`${fontSans.variable} ${fontMono.variable} font-sans antialiased `}
       >
